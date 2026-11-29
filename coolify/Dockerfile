@@ -12,7 +12,7 @@
 # https://github.com/coollabsio/coolify
 
 # https://hub.docker.com/r/coollabsio/coolify/tags - released versions only.
-ARG COOLIFY_VERSION=4.7.9
+ARG COOLIFY_VERSION=4.7.10
 
 FROM coollabsio/coolify:${COOLIFY_VERSION}
 
